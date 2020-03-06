@@ -1,1 +1,1 @@
-This is a test footer. :)
+paul e is the real paul - George Washington
