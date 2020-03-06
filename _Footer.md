@@ -1,1 +1,1 @@
-paul e is the real paul - George Washington
+"Paul E is the real Paul." - George Washington
