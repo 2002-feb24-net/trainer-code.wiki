@@ -22,10 +22,10 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 
 ### core / domain / business logic
 * class library
-* contains all business logic (e.g. 
+* contains all business logic
 * contains domain classes (customer, order, store, product, etc.)
-* documentation with `<summary>` XML comments (optional: `<params>` and `<return>`)
-* has no dependency on UI or any input/output considerations
+* documentation with `<summary>` XML comments on all public types and members (optional: `<params>` and `<return>`)
+* (recommended: has no dependency on UI, data access, or any input/output considerations)
 
 #### customer
 * has first name, last name, etc.
@@ -52,7 +52,7 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * has only display- and input-related code
 * low-priority component, will be replaced when we move to project 1
 
-### data access (optional)
+### data access (recommended)
 * class library
 * recommended separate project for serialization and deserialization code
 * contains data access logic but no business logic
