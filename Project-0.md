@@ -19,6 +19,8 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * (optional: asynchronous file I/O) [new]
 
 ## design [new]
+* don't use public fields
+* define and use at least one interface
 
 ### core / domain / business logic
 * class library
