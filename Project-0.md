@@ -16,6 +16,7 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
+* (optional: asynchronous file I/O)
 
 ## design [new]
 
@@ -34,15 +35,15 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * has a store location
 * has a customer
 * has an order time (when the order was placed)
-* can contain multiple product types in the same order
+* can contain multiple kinds of product in the same order
 * rejects orders with unreasonably high product quantities
-* must have some additional business rules
+* (optional: some additional business rules, like special deals)
 
 #### location
 * has an inventory
 * inventory decreases when orders are accepted
 * rejects orders that cannot be fulfilled with remaining inventory
-* (optional: more than one inventory item decrements for a given product order, for at least one product)
+* (optional: for at least one product, more than one inventory item decrements when ordering that product)
 
 #### product (etc.)
 
