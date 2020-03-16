@@ -9,6 +9,54 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * display all order history of a store location
 * display all order history of a customer
 * input validation
+* exception handling [new]
+* deserialize data from disk on startup [new]
+* serialize data to disk [new]
+* persistent data (read from file); no prices, customers, order history, etc. hardcoded in C# [new]
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
+
+## design [new]
+
+### core / domain / business logic
+* class library
+* contains all business logic (e.g. 
+* contains domain classes (customer, order, store, product, etc.)
+* documentation with `<summary>` XML comments (optional: `<params>` and `<return>`)
+* has no dependency on UI or any input/output considerations
+
+#### customer
+* has first name, last name, etc.
+* (optional: has a default store location to order from)
+
+#### order
+* has a store location
+* has a customer
+* has an order time (when the order was placed)
+* can contain multiple product types in the same order
+* rejects orders with unreasonably high product quantities
+* must have some additional business rules
+
+#### location
+* has an inventory
+* inventory decreases when orders are accepted
+* rejects orders that cannot be fulfilled with remaining inventory
+* (optional: more than one inventory item decrements for a given product order, for at least one product)
+
+#### product (etc.)
+
+### user interface
+* interactive console application
+* has only display- and input-related code
+* low-priority component, will be replaced when we move to project 1
+
+### data access (optional)
+* class library
+* recommended separate project for serialization and deserialization code
+* contains data access logic but no business logic
+
+### test
+* at least 10 test methods
+* use TDD for some of the application
+* focus on unit testing business logic; testing the console app is very low priority
