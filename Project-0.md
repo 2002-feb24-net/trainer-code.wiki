@@ -9,16 +9,18 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * display all order history of a store location
 * display all order history of a customer
 * input validation
-* exception handling [new]
-* deserialize data from disk on startup [new]
-* serialize data to disk [new]
-* persistent data (read from file); no prices, customers, order history, etc. hardcoded in C# [new]
+* exception handling
+* persistent data; no prices, customers, order history, etc. hardcoded in C# [new]
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
-* (optional: asynchronous file I/O) [new]
+* (optional: asynchronous network & file I/O) [new]
+* (optional: deserialize data from disk) [now optional]
+* (optional: serialize data to disk) [now optional]
 
-## design [new]
+## design
+* use EF Core (either database-first approach or code-first approach) [new]
+* use an Azure SQL DB in third normal form [new]
 * don't use public fields
 * define and use at least one interface
 
@@ -56,10 +58,10 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 
 ### data access (recommended)
 * class library
-* recommended separate project for serialization and deserialization code
+* recommended separate project for data access code using EF Core
 * contains data access logic but no business logic
+* use repository pattern for separation of concerns
 
 ### test
 * at least 10 test methods
-* use TDD for some of the application
 * focus on unit testing business logic; testing the console app is very low priority
