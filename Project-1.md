@@ -26,15 +26,12 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * use an Azure SQL DB in third normal form
 * don't use public fields
 * define and use at least one interface
-* separate data access concerns with repository pattern [new]
-* separate request processing and presentation concerns with MVC pattern [new]
 
 ### core / domain / business logic
 * class library
 * contains all business logic
 * contains domain classes (customer, order, store, product, etc.)
 * documentation with `<summary>` XML comments on all public types and members (optional: `<params>` and `<return>`)
-
 
 #### customer
 * has first name, last name, etc.
@@ -58,6 +55,7 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 
 ### user interface
 * ASP.NET Core MVC web application [new]
+* separate request processing and presentation concerns with MVC pattern [new]
 * strongly-typed views [new]
 * minimize logic in views [new]
 * use dependency injection [new]
@@ -73,4 +71,4 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 ### test
 * at least 10 test methods
 * focus on unit testing business logic
-* data access tests (if present) should not impact the app's actual database
+* data access tests (if present) should not impact the app's actual database [new]
