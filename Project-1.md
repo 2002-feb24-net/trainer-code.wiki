@@ -13,7 +13,7 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * exception handling
 * CSRF prevention
 * persistent data; no prices, customers, order history, etc. hardcoded in C#
-* logging
+* logging [new]
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
