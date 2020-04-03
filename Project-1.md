@@ -8,12 +8,13 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * display details of an order
 * display all order history of a store location
 * display all order history of a customer
-* client-side validation [new]
-* server-side validation [new]
+* client-side validation
+* server-side validation
 * exception handling
+* publicly available online [new]
 * CSRF prevention
 * persistent data; no prices, customers, order history, etc. hardcoded in C#
-* logging [new]
+* logging
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
@@ -22,6 +23,7 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 * (optional: serialize data to disk)
 
 ## design
+* continuous integration via Git and Azure Pipelines, deploying to Azure App Service [new]
 * use EF Core (either database-first approach or code-first approach)
 * use an Azure SQL DB in third normal form
 * don't use public fields
@@ -54,15 +56,15 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 #### product (etc.)
 
 ### user interface
-* ASP.NET Core MVC web application [new]
-* separate request processing and presentation concerns with MVC pattern [new]
-* strongly-typed views [new]
-* minimize logic in views [new]
-* use dependency injection [new]
-* customize the default styling to some extent [new]
-* keep CodeNamesLikeThis out of the visible UI [new]
+* ASP.NET Core MVC web application
+* separate request processing and presentation concerns with MVC pattern
+* strongly-typed views
+* minimize logic in views
+* use dependency injection
+* customize the default styling to some extent
+* keep CodeNamesLikeThis out of the visible UI
 
-### data access [newly required]
+### data access
 * class library
 * contains EF Core DbContext and entity classes
 * contains data access logic but no business logic
@@ -71,4 +73,4 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
 ### test
 * at least 10 test methods
 * focus on unit testing business logic
-* data access tests (if present) should not impact the app's actual database [new]
+* data access tests (if present) should not impact the app's actual database
