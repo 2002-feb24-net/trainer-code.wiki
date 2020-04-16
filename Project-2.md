@@ -6,6 +6,13 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
     - error handling on requests to APIs
     - deployed to Azure App Service
     - supports deep links
+    - at least 50% of user stories must be fulfilled by the Angular app (but ideally all)
+- (optional: ASP.NET Core MVC web application)
+    - some user stories can be fulfilled in a separate MVC application instead
+    - must not connect directly to the database
+    - consume the REST service (using HttpClient) just like the Angular app has to
+    - validation, security, etc.
+    - deployed to Azure App Service
 - ASP.NET Core REST service
     - follow standard HTTP uniform interface, except hypermedia
     - architecture with separation of concerns between domain/business logic, data access, and API; repository pattern
@@ -25,8 +32,8 @@ Feb 24 2020 Arlington .NET Extended / Nick Escalona
             - Code coverage at least 30% for API, at least 20% for Angular app
             - Reliability/Security/Maintainability at least B
     - (optional: deploy in release definition or separate job instead of in build job, and use health checks)
-- (unconfirmed possibility) must have some calls to an external API, or integration with some other service
-- (unconfirmed possibility) authentication and authorization with Auth0 or Okta
+- (optional: calls an external API, or integrates with some other service)
+- (optional: authentication and authorization with e.g. Auth0 or Okta)
 - Scrum processes
     - Project board to track user stories across team. (no requirements on how detailed)
     - Standup at least two or three times a week
