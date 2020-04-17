@@ -5,6 +5,7 @@
     - events
         - event listeners, propagation, bubbling, capturing
     - XSS
+    - CORS
 - Node.js
     - NPM, npm CLI
     - package.json, scripts, semver
