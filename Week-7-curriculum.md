@@ -1,0 +1,9 @@
+- microservices architecture
+  - https://martinfowler.com/microservices/
+- Docker
+  - https://docs.microsoft.com/en-us/dotnet/architecture/microservices/container-docker-introduction/
+  - https://docs.docker.com/get-started/
+- Kubernetes (note, understanding Docker/containers is an important prereq to understanding Kubernetes)
+  - https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/
+  - https://docs.microsoft.com/en-us/azure/aks/concepts-clusters-workloads
+  - maybe AKS
