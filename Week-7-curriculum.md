@@ -1,9 +1,18 @@
 - microservices architecture
   - https://martinfowler.com/microservices/
+  - principles, advantages, disadvantages, problems, solutions
 - Docker
   - https://docs.microsoft.com/en-us/dotnet/architecture/microservices/container-docker-introduction/
   - https://docs.docker.com/get-started/
-- Kubernetes (note, understanding Docker/containers is an important prereq to understanding Kubernetes)
+  - VM vs. container, daemon/client, Docker Machine
+  - container, image, Dockerfile, registry
+  - CLI commands, Dockerfile commands
+  - multi-stage build
+  - Docker Compose
+- Kubernetes
   - https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/
   - https://docs.microsoft.com/en-us/azure/aks/concepts-clusters-workloads
-  - maybe AKS
+  - https://platform9.com/blog/kubernetes-enterprise-chapter-2-kubernetes-architecture-concepts/
+  - cluster, node (master, worker), pod, deployment, service (clusterip, nodeport, loadbalancer)
+  - kubectl (get, describe, run, apply)
+  - AKS
