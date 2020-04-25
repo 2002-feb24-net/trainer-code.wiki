@@ -14,5 +14,5 @@
   - https://docs.microsoft.com/en-us/azure/aks/concepts-clusters-workloads
   - https://platform9.com/blog/kubernetes-enterprise-chapter-2-kubernetes-architecture-concepts/
   - cluster, node (master, worker), pod, deployment, service (clusterip, nodeport, loadbalancer)
-  - kubectl (get, describe, run, apply)
+  - kubectl (get, describe, run, apply), context
   - AKS
