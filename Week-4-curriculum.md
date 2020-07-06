@@ -1,3 +1,11 @@
+- ASP.NET Core MVC leftovers
+    - TempData
+    - Attribute routing
+    - Partial views
+    - Filters (Authorization, Exception, Resource, Action, Result)
+    - Testing (Mock, Moq, integration testing)
+
+
 - Version control (Git)
     - branches (remote, remote tracking, local tracking, local)
     - merging (fast forward, non-fast-forward, merge resolution)
